@@ -1,0 +1,8 @@
+/* NOVA motion system: preserved from the original interface. */
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes pulse {
+  50% { transform: scale(1.07); filter: brightness(1.25); }
+}

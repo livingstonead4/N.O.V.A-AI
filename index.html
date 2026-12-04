@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOVA — Personal AI Interface</title>
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/animations.css">
+</head>
+<body>
+<header>
+  <div class="brand">NOVA<span>PERSONAL AI SYSTEM</span></div>
+  <div class="status"><span><i class="dot"></i> SYSTEM ONLINE</span><span class="hide">SECURE SESSION</span><span>V 1.0</span></div>
+</header>
+<main>
+  <div class="topline">
+    <div><div class="eyebrow">WELCOME BACK</div><h1>How can I assist you?</h1></div>
+    <div><div class="clock" id="clock">00:00:00</div><div class="date" id="date">LOADING DATE</div></div>
+  </div>
+  <section class="grid">
+    <div class="panel">
+      <div class="panel-title">SYSTEM OVERVIEW</div>
+      <div class="metrics">
+        <div><div class="metric-head"><span>MEMORY INDICATOR</span><b id="memoryValue">—</b></div><div class="bar"><i id="memoryBar" style="width:38%"></i></div></div>
+        <div><div class="metric-head"><span>PROCESSOR STATUS</span><b>READY</b></div><div class="bar"><i style="width:72%"></i></div></div>
+        <div><div class="metric-head"><span>NETWORK</span><b id="network">CHECKING</b></div><div class="bar"><i id="networkBar" style="width:88%"></i></div></div>
+      </div>
+      <div style="margin-top:24px" class="readout"><span>PLATFORM</span><b id="platform">Browser</b></div>
+      <div class="readout"><span>LANGUAGE</span><b id="language">—</b></div>
+      <div class="readout"><span>DISPLAY</span><b id="screen">—</b></div>
+      <p style="font-size:9px;color:#56748b;line-height:1.6;margin-top:14px">Browser-based indicators only. This page does not read actual CPU or RAM usage.</p>
+    </div>
+    <div class="panel core-panel">
+      <div class="panel-title" style="width:100%">NEURAL INTERFACE / 01</div>
+      <div class="core-wrap"><div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div><div class="core"></div></div>
+      <div class="core-label"><strong>NOVA CORE</strong><small id="coreStatus">AWAITING COMMAND</small></div>
+      <div style="display:flex;gap:9px;margin-top:23px;z-index:1"><button class="primary" id="focusBtn">INITIALIZE</button><button id="clearBtn">RESET SESSION</button></div>
+    </div>
+    <div class="panel">
+      <div class="panel-title">ACTIVITY LOG</div>
+      <div class="activity" id="activity">
+        <p><time>00:00</time> Interface initialized.</p>
+        <p><time>00:00</time> Neural core standing by.</p>
+        <p><time>00:00</time> Awaiting user input.</p>
+      </div>
+      <div style="margin-top:22px" class="panel-title">QUICK ACTIONS</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><button class="quick" data-prompt="Tell me what you can do.">CAPABILITIES</button><button class="quick" data-prompt="Give me a short motivational message.">MOTIVATE</button><button class="quick" data-prompt="Help me plan my study session.">STUDY MODE</button><button class="quick" data-prompt="Explain cybersecurity in simple terms.">CYBER MODE</button></div>
+    </div>
+    <div class="panel chat-panel">
+      <div class="panel-title">COMMUNICATION CHANNEL</div>
+      <div class="chat-layout"><div class="messages" id="messages"><div class="msg"><span class="who">NOVA</span>Interface online. Hello! Type a message below to begin.</div></div><button class="voice" id="voiceBtn">🎙 VOICE</button></div>
+      <div class="controls" style="margin-top:12px"><input class="input" id="chatInput" placeholder="Enter a command or message..." autocomplete="off"><button class="primary" id="sendBtn">SEND</button></div>
+    </div>
+  </section>
+  <div class="footer"><span>NOVA PERSONAL INTERFACE</span><span>LOCAL DEMO • NOT CONNECTED TO AN AI SERVICE</span><span>DESIGNED FOR EXPLORATION</span></div>
+</main>
+<script type="module" src="/js/app.js"></script>
+</body>
+</html>
